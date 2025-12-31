@@ -1,0 +1,51 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.text { padding: 20px; }
+
+.navbar {
+  background: #1f3c88;
+  color: white;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.logo { height: 40px; }
+.school-name { font-weight: bold; }
+
+.nav-right a {
+  color: white;
+  margin-left: 10px;
+  text-decoration: none;
+}
+
+.hero {
+  background: #e6eefc;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.club-list {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.clbimg {
+  width: 200px;
+  border-radius: 8px;
+}
+
+.titleimg {
+  width: 300px;
+  display: block;
+  margin: 10px 0;
+}
+
+.footer-logo {
+  width: 20px;
+}
